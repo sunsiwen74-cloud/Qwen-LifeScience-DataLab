@@ -1,0 +1,8 @@
+{
+ "status":"post hoc exploratory",
+ "eval_batch":8, "per_class":150, "candidate_draws":128,
+ "variants":{"lower":["yes","no","maybe"],"title":["Yes","No","Maybe"],"space":[" yes"," no"," maybe"],"letters":["A","B","C"]},
+ "prompts":{"explicit":"Classify the study finding. Use yes for supported, no for contradicted, maybe for inconclusive. Output only yes, no or maybe.",
+ "reverse":"Use only the abstract. Answer the question with exactly maybe, no or yes.",
+ "mapped":"Use only the abstract. Output one letter: A for yes, B for no, C for maybe."}
+}

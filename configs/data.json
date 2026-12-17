@@ -1,0 +1,10 @@
+{
+  "source": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/data/",
+  "sha256": {
+    "ori_pqal.json": "8b3276be8942ebbd77f3ddcda12c1749bf0e490045a736fd8438ee40cf37a41d",
+    "test_ground_truth.json": "939fe566f09017d13b1ca64d2ddfee0bc2374b366048152997669cccedc44d51"
+  },
+  "seed": 42, "validation": 50, "near_jaccard": 0.8,
+  "results_headers": ["RESULTS", "FINDINGS", "MAIN RESULTS"],
+  "license": "MIT (repository); underlying abstract rights may vary"
+}
