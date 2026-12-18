@@ -1,0 +1,83 @@
+{
+  "input": 1000,
+  "missing": {
+    "QUESTION": 0,
+    "CONTEXTS": 0,
+    "LABELS": 0,
+    "MESHES": 0,
+    "YEAR": 58,
+    "reasoning_required_pred": 0,
+    "reasoning_free_pred": 0,
+    "final_decision": 0,
+    "LONG_ANSWER": 0
+  },
+  "duplicate_pairs": 0,
+  "quarantined": 0,
+  "cross_split_pairs": 0,
+  "train": {
+    "n": 450,
+    "sha256": "594579594bd782c761107c8a9503d54378bbb116dc4559a31d35f518183388f2",
+    "labels": {
+      "maybe": 50,
+      "yes": 248,
+      "no": 152
+    },
+    "grade": {
+      "R": 425,
+      "U": 25
+    },
+    "reordered": 425,
+    "flags": {
+      "decision_disagreement": 99,
+      "no_shared_mesh": 205,
+      "unmatched_conclusion_percentage": 8,
+      "no_result_header": 25
+    }
+  },
+  "preview_128_words": {
+    "original": 10212,
+    "priority": 35201,
+    "more": 390,
+    "less": 0
+  },
+  "val": {
+    "n": 50,
+    "sha256": "af0fd5e74175ca9a190ef2153a7745f15eac69402be026f40b150fd5a7721905",
+    "labels": {
+      "yes": 28,
+      "maybe": 5,
+      "no": 17
+    },
+    "grade": {
+      "R": 49,
+      "U": 1
+    },
+    "reordered": 49,
+    "flags": {
+      "no_shared_mesh": 23,
+      "decision_disagreement": 10,
+      "no_result_header": 1,
+      "unmatched_conclusion_percentage": 2
+    }
+  },
+  "test": {
+    "n": 500,
+    "sha256": "8b01b10832a092b62719f679cec850b9bd7fe14ed974a3bdf85fde73fe7701f7",
+    "labels": {
+      "yes": 276,
+      "maybe": 55,
+      "no": 169
+    },
+    "grade": {
+      "R": 473,
+      "U": 27
+    },
+    "reordered": 473,
+    "flags": {
+      "no_shared_mesh": 237,
+      "decision_disagreement": 110,
+      "no_result_header": 27,
+      "unmatched_conclusion_percentage": 7
+    }
+  }
+}

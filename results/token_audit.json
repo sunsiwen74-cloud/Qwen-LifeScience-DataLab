@@ -1,0 +1,19 @@
+{
+  "label_ids": [
+    [
+      9693
+    ],
+    [
+      2152
+    ],
+    [
+      36760
+    ]
+  ],
+  "n": 450,
+  "changed": 425,
+  "more_result_tokens": 297,
+  "evidence_tokens_each": 108672,
+  "result_tokens_B": 35350,
+  "result_tokens_C": 61554
+}
