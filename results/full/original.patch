@@ -1,0 +1,56 @@
+--- a/scripts/inputs.py
++++ b/scripts/inputs.py
+@@ -41 +41 @@
+-def example(row,tok,arm,system=None):
++def example(row,tok,arm):
+@@ -45 +45 @@
+-        {'role':'system','content':system or 'Use only the abstract. Answer the question with exactly yes, no or maybe.'},
++        {'role':'system','content':'Use only the abstract. Answer the question with exactly yes, no or maybe.'},
+@@ -49 +49 @@
+-    context = [] if arm=="Q" else evidence(row,encode)[arm=='C'][0]
++    context = evidence(row,encode)[arm=='C'][0]
+--- a/scripts/prepare.py
++++ b/scripts/prepare.py
+@@ -21 +21 @@
+-    p.parent.mkdir(parents=True,exist_ok=True)
++    p.parent.mkdir(exist_ok=True)
+--- a/scripts/train.py
++++ b/scripts/train.py
+@@ -11,8 +11,3 @@
+-parser.add_argument('mode',choices=['smoke','full','explore'])
+-mode=parser.parse_args().mode
+-smoke=mode=='smoke'
+-extra=mode=='explore'
+-if extra:
+-    from explore import balance,probe,spec
+-
+-out = root/'runs'/mode
++parser.add_argument('mode',choices=['smoke','full'])
++smoke = parser.parse_args().mode=='smoke'
++out = root/'runs'/('smoke' if smoke else 'full')
+@@ -52,6 +46,0 @@
+-if extra:
+-    idx=balance(train,sets['B'])
+-    sets['D']=[sets['B'][i] for i in idx]
+-    save('sampling.json',dict(pmids=[train[i]['pmid'] for i in idx],
+-         tokens={k:sum(len(x) for x,y in ds) for k,ds in sets.items()}))
+-    question_only=encode(evaluation,'Q')
+@@ -59 +47,0 @@
+-eval_bs = spec['eval_batch'] if extra else bs
+@@ -79,2 +67,2 @@
+-    for i in range(0,len(dataset),eval_bs):
+-        batch = dataset[i:i+eval_bs]
++    for i in range(0,len(dataset),bs):
++        batch = dataset[i:i+bs]
+@@ -121 +109 @@
+-for arm in ('ADBC' if extra else 'ABC'):
++for arm in 'ABC':
+@@ -135,4 +122,0 @@
+-    if extra and arm=='A':
+-        probe(model,tok,val,'cuda',dtype,save)
+-    if extra and arm!='A':
+-        model.save_pretrained(root/'adapters'/arm)
+@@ -144,3 +127,0 @@
+-    if extra:
+-        qloss,qpred=evaluate(question_only)
+-        save(arm+'_Q.json',dict(eval_loss=qloss,predictions={r['pmid']:p for r,p in zip(evaluation,qpred)}))
