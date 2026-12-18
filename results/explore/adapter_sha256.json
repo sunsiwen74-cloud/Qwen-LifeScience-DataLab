@@ -1,0 +1,8 @@
+{
+  "adapters/B/adapter_model.safetensors": "3db145c380a70e6fc8cde56793756e66a39db107cd8b8c7f3c9e696a71679e8f",
+  "adapters/B/adapter_config.json": "a8c5c998d28febae2b4fa664560ea2f4f209abb87e48728f944778109c28ec8a",
+  "adapters/C/adapter_model.safetensors": "1b433bc072f0fba1824dae042455cfcd74bbf3cd9c9072e7859d78a2e927e047",
+  "adapters/C/adapter_config.json": "a8c5c998d28febae2b4fa664560ea2f4f209abb87e48728f944778109c28ec8a",
+  "adapters/D/adapter_model.safetensors": "2b8384516605427a3cb371922eef626a18de9e5bfc2dbebded16ae1bae07d752",
+  "adapters/D/adapter_config.json": "a8c5c998d28febae2b4fa664560ea2f4f209abb87e48728f944778109c28ec8a"
+}

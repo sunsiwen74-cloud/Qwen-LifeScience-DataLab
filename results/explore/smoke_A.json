@@ -1,0 +1,13 @@
+{
+  "seconds_fit_with_validation": 1.718600003641768e-05,
+  "seconds_eval": 8.339680201999954,
+  "peak_MiB": 2850.751953125,
+  "eval_loss": 3.7273045778274536,
+  "trainable": 0,
+  "predictions": {
+    "10354335": "maybe",
+    "10430303": "maybe",
+    "11296674": "maybe",
+    "11380492": "maybe"
+  }
+}
